@@ -28,14 +28,15 @@
 
 ## 🚀 Projects
 
-- **[ResumeLens – AI-Powered Resume Analyzer]https://github.com/shravv125-cmyk/resume-analyzer** – A resume analysis web application featuring rule-based ATS scoring, skill gap detection, and AI-powered feedback using the Grok API.  
+- **[ResumeLens – AI-Powered Resume Analyzer](YOUR_GITHUB_LINK)** – A resume analysis web application featuring rule-based ATS scoring, skill gap detection, and AI-powered feedback using the Grok API.  
   *Tech Stack: Python, Flask, MySQL, HTML, CSS, JavaScript, Grok API.*
 
-- **[LatentSound – Vibe & Mood Playlist Organizer][(YOUR_GITHUB_LINK)](https://github.com/shravv125-cmyk/vibe-playlist-creator)** – A mood-based music playlist generator using K-Means clustering on Spotify audio features to recommend songs based on different vibes.  
+- **[LatentSound – Vibe & Mood Playlist Organizer]([YOUR_GITHUB_LINK](https://github.com/shravv125-cmyk/vibe-playlist-creator))** – A mood-based music playlist generator using K-Means clustering on Spotify audio features to recommend songs based on different vibes.  
   *Tech Stack: Python, Streamlit, Pandas, NumPy, Scikit-learn.*
 
-- **[PDF AI Assistant][(YOUR_GITHUB_LINK)](https://github.com/shravv125-cmyk/Ask_question)** – A RAG-based application that answers questions from uploaded PDF documents using embeddings and vector search.  
+- **[PDF AI Assistant](YOUR_GITHUB_LINK)** – A RAG-based application that answers questions from uploaded PDF documents using embeddings and vector search.  
   *Tech Stack: Python, Flask, MySQL, Sentence Transformers, FAISS, Groq API.*
+
   
 ## 📚 Currently Exploring
 
